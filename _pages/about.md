@@ -69,7 +69,15 @@ Before pursuing research in applied mathematics, I was trained in mathematics ed
 
 - **Binh Thuan Tran** and Nicolas Schreuder (2026).
   [Minimax-Optimal Two-Sample Test with Sliced Wasserstein](https://proceedings.mlr.press/v300/tran26c.html).
-  **AISTATS 2026**.
+  <span style="background:#002147;
+             color:white;
+             padding:3px 9px;
+             border-radius:4px;
+             font-size:0.85em;
+             font-weight:600;">
+  AISTATS 2026
+</span>
+
 
 - **Binh Thuan Tran** and K. Nguyen (2026).
   [Sliced Orlicz-Wasserstein](https://drive.google.com/file/d/1-KmuPPWRMfJQmOePG28AIJA8GoPgudla/view?usp=sharing).
