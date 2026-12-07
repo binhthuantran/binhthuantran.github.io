@@ -23,3 +23,90 @@
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
 <!-- end custom head snippets -->
+
+<style>
+  :root {
+    --oxford: #002147;
+    --oxford-link: #254e83;
+    --oxford-bg: #f8fafc;
+    --oxford-heading: #002147;
+  }
+
+  html[data-theme="dark"] {
+    --oxford-bg: #151c26;
+    --oxford-heading: #c4d6ef;
+    --oxford-link: #9dbfea;
+  }
+
+  /* Website background */
+  body {
+    background-color: var(--oxford-bg) !important;
+  }
+
+  /* Oxford Blue header */
+  .masthead,
+  .masthead__inner-wrap,
+  .greedy-nav {
+    background: var(--oxford) !important;
+  }
+
+  .masthead a,
+  .masthead i,
+  .greedy-nav a {
+    color: white !important;
+  }
+
+  /* Headings */
+  .archive h1,
+  .archive h2,
+  .page__title,
+  .page__content h2,
+  .author__name,
+  .author__name a {
+    color: var(--oxford-heading) !important;
+  }
+
+  .archive h2,
+  .page__content h2 {
+    border-left: 4px solid var(--oxford-heading);
+    padding-left: 12px;
+    margin-top: 35px;
+  }
+
+  /* Hyperlinks */
+  .archive a,
+  .page__content a {
+    color: var(--oxford-link) !important;
+    text-decoration: none;
+  }
+
+  .archive a:hover,
+  .page__content a:hover {
+    text-decoration: underline;
+  }
+
+  /* Typography */
+  .archive p,
+  .archive li {
+    font-size: 0.95em;
+    line-height: 1.65;
+    text-wrap: pretty;
+  }
+
+  /* Profile picture */
+  .author__avatar img {
+    border: 2px solid var(--oxford-heading);
+    padding: 4px;
+  }
+
+  /* Footer */
+  .page__footer {
+    background: var(--oxford) !important;
+    color: white !important;
+  }
+
+  .page__footer a,
+  .page__footer-copyright {
+    color: white !important;
+  }
+</style>
