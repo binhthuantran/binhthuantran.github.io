@@ -12,8 +12,6 @@ My research has focused on the statistical aspects of the sliced Wasserstein dis
 Before pursuing research in applied mathematics, I was trained in mathematics education and worked as a mathematics teacher at the [VNU-HCM High School for the Gifted](https://en.wikipedia.org/wiki/VNU-HCM_High_School_for_the_Gifted) in Vietnam.
 
 ## Publications
-{: #publications}
-
 *The preprints below are currently being revised. Preliminary versions are available via the provided links.*
 
 - **Binh Thuan Tran** and Nicolas Schreuder (2026).
@@ -37,7 +35,6 @@ Before pursuing research in applied mathematics, I was trained in mathematics ed
   *In preparation for submission*.
 
 ## Talks
-{: #talks}
 - **July 2026:** CAp, Montpellier, France.
 - **June 2026:** 57th Journées de Statistique, Clermont-Ferrand, France.
 - **May 2026:** AISTATS 2026.
@@ -45,7 +42,6 @@ Before pursuing research in applied mathematics, I was trained in mathematics ed
 - **October 2025:** Journée de rentrée des doctorants, LAMA.
 
 ## Teaching
-{: #teaching}
 - **September–November 2026:** Teaching Assistant (TD/TP),
   M2 High-Dimensional Statistics, with Mohamed Hebiri
   (taught in French).
@@ -53,7 +49,6 @@ Before pursuing research in applied mathematics, I was trained in mathematics ed
 - **2020–2022:** Trainee Mathematics Teacher, Hung Vuong and Pham Phu Thu High Schools, Vietnam.
 
 ## Curriculum Vitae
-{: #cv}
 [Download my CV (PDF)](/files/CV.pdf) — *Last updated: December 7, 2026.*
 
 **Contact:** binh-thuan.tran3@univ-eiffel.fr or tranbinhthuansp@gmail.com
