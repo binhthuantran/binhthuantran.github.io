@@ -23,7 +23,24 @@
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
 <!-- end custom head snippets -->
+/* Fix Oxford Blue header */
+.masthead__menu,
+.masthead__menu-item,
+.greedy-nav .visible-links,
+.greedy-nav .visible-links li,
+.greedy-nav button,
+.greedy-nav a {
+  background: transparent !important;
+  color: #ffffff !important;
+}
 
+.greedy-nav .visible-links a::before {
+  background: #ffffff !important;
+}
+
+.masthead {
+  border-bottom: 3px solid #254e83;
+}
 <style>
   :root {
     --oxford: #002147;
