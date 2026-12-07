@@ -22,7 +22,7 @@ repository               : "binhthuantran/binhthuantran.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "portrait.png"
   name             : "Binh Thuan Tran"
   pronouns         : # example: "she/her"  
   bio              : "PhD Candidate in Applied Mathematics"
