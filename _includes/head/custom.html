@@ -23,25 +23,8 @@
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
 <!-- end custom head snippets -->
-/* Fix Oxford Blue header */
-.masthead__menu,
-.masthead__menu-item,
-.greedy-nav .visible-links,
-.greedy-nav .visible-links li,
-.greedy-nav button,
-.greedy-nav a {
-  background: transparent !important;
-  color: #ffffff !important;
-}
-
-.greedy-nav .visible-links a::before {
-  background: #ffffff !important;
-}
-
-.masthead {
-  border-bottom: 3px solid #254e83;
-}
 <style>
+  /* Oxford Blue theme */
   :root {
     --oxford: #002147;
     --oxford-link: #254e83;
@@ -49,6 +32,7 @@
     --oxford-heading: #002147;
   }
 
+  /* Dark mode */
   html[data-theme="dark"] {
     --oxford-bg: #151c26;
     --oxford-heading: #c4d6ef;
@@ -73,6 +57,25 @@
     color: white !important;
   }
 
+  /* Fix Oxford Blue header */
+  .masthead__menu,
+  .masthead__menu-item,
+  .greedy-nav .visible-links,
+  .greedy-nav .visible-links li,
+  .greedy-nav button,
+  .greedy-nav a {
+    background: transparent !important;
+    color: #ffffff !important;
+  }
+
+  .greedy-nav .visible-links a::before {
+    background: #ffffff !important;
+  }
+
+  .masthead {
+    border-bottom: 3px solid #254e83;
+  }
+
   /* Headings */
   .archive h1,
   .archive h2,
@@ -95,6 +98,7 @@
   .page__content a {
     color: var(--oxford-link) !important;
     text-decoration: none;
+    transition: color 0.2s ease;
   }
 
   .archive a:hover,
