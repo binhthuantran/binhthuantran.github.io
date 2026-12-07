@@ -40,7 +40,7 @@ Before pursuing research in applied mathematics, I was trained in mathematics ed
 - **September–November 2026:** Teaching Assistant (TD/TP),
   M2 High-Dimensional Statistics, with Mohamed Hebiri
   (taught in French).
-- **2021–2022:** Mathematics Teacher, VNU-HCM High School for the Gifted, Vietnam.
+- **2021–2022:** Mathematics Teacher, [VNU-HCM High School for the Gifted, Vietnam](https://en.wikipedia.org/wiki/VNU-HCM_High_School_for_the_Gifted).
 - **2020–2022:** Trainee Mathematics Teacher, Hung Vuong and Pham Phu Thu High Schools, Vietnam.
 
 ## Curriculum Vitae
