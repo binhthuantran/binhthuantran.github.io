@@ -47,3 +47,5 @@ Before pursuing research in applied mathematics, I was trained in mathematics ed
 {: #cv}
 
 [Download my CV (PDF)](/files/CV.pdf)
+
+**Contact:** binh-thuan.tran3@univ-eiffel.fr or tranbinhthuansp@gmail.com
