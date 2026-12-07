@@ -142,4 +142,88 @@
   .page__footer-copyright {
     color: white !important;
   }
+/* Professor Cat */
+.professor-cat {
+  position: relative;
+  max-width: 210px;
+  margin: 30px auto 0;
+  text-align: center;
+  clear: both;
+}
+
+.professor-cat[open] {
+  padding-top: 72px;
+}
+
+.professor-cat summary {
+  cursor: pointer;
+  list-style: none;
+  width: 135px;
+  margin: auto;
+  transition: transform 0.25s ease;
+}
+
+.professor-cat summary::-webkit-details-marker {
+  display: none;
+}
+
+.professor-cat summary::marker {
+  content: "";
+}
+
+.professor-cat summary:hover {
+  transform: translateY(-5px);
+}
+
+.professor-cat svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cat-message {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  background: #ede9fe;
+  color: #66518b;
+  border: 1px solid #c4b5fd;
+  border-radius: 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  box-shadow: 0 3px 10px rgba(0,33,71,0.08);
+}
+
+.cat-eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cat-blink 5s infinite;
+}
+
+@keyframes cat-blink {
+  0%, 44%, 49%, 100% { transform: scaleY(1); }
+  46%, 47% { transform: scaleY(0.08); }
+}
+
+.cat-tail {
+  transform-origin: 119px 118px;
+  animation: cat-tail-wag 3s ease-in-out infinite;
+}
+
+@keyframes cat-tail-wag {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(12deg); }
+}
+
+@media (max-width: 767px) {
+  .professor-cat { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cat-eyes, .cat-tail { animation: none; }
+  .professor-cat summary { transition: none; }
+}
 </style>
