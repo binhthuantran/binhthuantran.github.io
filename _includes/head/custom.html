@@ -114,11 +114,23 @@
     text-wrap: pretty;
   }
 
-  /* Profile picture */
-  .author__avatar img {
-    border: 2px solid var(--oxford-heading);
-    padding: 4px;
-  }
+/* Profile picture */
+.author__avatar img {
+  width: 200px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 12px !important;
+  border: 2px solid #002147;
+  padding: 4px;
+  box-shadow: 0 4px 15px rgba(0, 33, 71, 0.12);
+  transition: transform 0.3s ease;
+}
+
+.author__avatar img:hover {
+  transform: scale(1.03);
+}
 
   /* Footer */
   .page__footer {
