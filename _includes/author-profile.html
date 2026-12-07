@@ -174,3 +174,214 @@
     </ul>
   </div>
 </div>
+
+<!-- Professor Cat -->
+<style>
+  .professor-cat {
+    position: relative;
+    width: 100%;
+    max-width: 210px;
+    margin: 30px auto 0;
+    text-align: center;
+    clear: both;
+  }
+
+  .professor-cat[open] {
+    padding-top: 72px;
+  }
+
+  .professor-cat summary {
+    cursor: pointer;
+    list-style: none;
+    width: 135px;
+    margin: auto;
+    transition: transform 0.25s ease;
+  }
+
+  .professor-cat summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .professor-cat summary::marker {
+    content: "";
+  }
+
+  .professor-cat summary:hover {
+    transform: translateY(-5px);
+  }
+
+  .professor-cat svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  /* Speech bubble */
+  .cat-message {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    background: #ede9fe;
+    color: #66518b;
+    border: 1px solid #c4b5fd;
+    border-radius: 14px;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,33,71,0.08);
+  }
+
+  /* Blinking eyes */
+  .cat-eyes {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: cat-blink 5s infinite;
+  }
+
+  @keyframes cat-blink {
+    0%, 44%, 49%, 100% {
+      transform: scaleY(1);
+    }
+    46%, 47% {
+      transform: scaleY(0.08);
+    }
+  }
+
+  /* Moving tail */
+  .cat-tail {
+    transform-origin: 119px 118px;
+    animation: cat-tail-wag 3s ease-in-out infinite;
+  }
+
+  @keyframes cat-tail-wag {
+    0%, 100% {
+      transform: rotate(0deg);
+    }
+    50% {
+      transform: rotate(12deg);
+    }
+  }
+
+  @media (max-width: 767px) {
+    .professor-cat {
+      display: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cat-eyes,
+    .cat-tail {
+      animation: none;
+    }
+
+    .professor-cat summary {
+      transition: none;
+    }
+  }
+</style>
+
+<details class="professor-cat" open>
+  <summary aria-label="Toggle Professor Cat greeting">
+
+    <svg viewBox="0 0 180 145"
+         xmlns="http://www.w3.org/2000/svg"
+         aria-hidden="true">
+
+      <!-- Tail -->
+      <path class="cat-tail"
+            d="M119 118 Q165 126 150 85"
+            stroke="#002147"
+            stroke-width="11"
+            stroke-linecap="round"
+            fill="none"/>
+
+      <!-- Body -->
+      <ellipse cx="90" cy="109"
+               rx="35" ry="26"
+               fill="#002147"/>
+
+      <ellipse cx="90" cy="115"
+               rx="20" ry="21"
+               fill="#f5f7fa"/>
+
+      <!-- Ears -->
+      <path d="M48 67 L48 19 L82 45
+               L103 45 L134 19 L133 67"
+            fill="#002147"/>
+
+      <path d="M56 33 L57 51 L71 46 Z
+               M126 33 L111 46 L126 51 Z"
+            fill="#b890a9"/>
+
+      <!-- Face -->
+      <ellipse cx="91" cy="74"
+               rx="46" ry="34"
+               fill="#002147"/>
+
+      <path d="M90 72 Q69 58 63 80
+               Q57 103 91 108
+               Q125 103 119 80
+               Q113 58 90 72"
+            fill="#f5f7fa"/>
+
+      <!-- Gold glasses -->
+      <circle cx="72" cy="65" r="13"
+              fill="none"
+              stroke="#caa65f"
+              stroke-width="2.8"/>
+
+      <circle cx="109" cy="65" r="13"
+              fill="none"
+              stroke="#caa65f"
+              stroke-width="2.8"/>
+
+      <path d="M85 65 H96"
+            stroke="#caa65f"
+            stroke-width="2"/>
+
+      <!-- Eyes -->
+      <g class="cat-eyes" fill="#caa65f">
+        <circle cx="72" cy="65" r="3.5"/>
+        <circle cx="109" cy="65" r="3.5"/>
+      </g>
+
+      <!-- Nose -->
+      <path d="M86 82 L96 82 L91 87 Z"
+            fill="#a88a91"/>
+
+      <!-- Mouth -->
+      <path d="M83 92 Q91 98 91 86
+               Q91 98 99 92"
+            stroke="#002147"
+            fill="none"
+            stroke-width="1.5"/>
+
+      <!-- Bow tie -->
+      <path d="M72 106 L90 113 L108 106
+               L108 122 L90 115 L72 122 Z"
+            fill="#a34656"/>
+
+      <!-- Paws -->
+      <ellipse cx="74" cy="132"
+               rx="13" ry="6"
+               fill="#f5f7fa"
+               stroke="#002147"/>
+
+      <ellipse cx="107" cy="132"
+               rx="13" ry="6"
+               fill="#f5f7fa"
+               stroke="#002147"/>
+
+    </svg>
+
+  </summary>
+
+  <div class="cat-message">
+    Thank you for visiting my website! ♡
+  </div>
+</details>
+<!-- End Professor Cat -->
+
