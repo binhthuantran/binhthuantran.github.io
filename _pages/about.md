@@ -1,3 +1,10 @@
+---
+layout: archive
+permalink: /
+title: "About me"
+author_profile: true
+---
+---
 <style>
   .page__content p,
   .page__content li,
@@ -9,12 +16,6 @@
   }
 </style>
 ---
-layout: archive
-permalink: /
-title: "About me"
-author_profile: true
----
-
 I am a third-year PhD student in Applied Mathematics at the [Laboratoire d'Analyse et de Mathématiques Appliquées (LAMA)](https://lama.u-pem.fr/), Université Gustave Eiffel, France, under the supervision of [Nicolas Schreuder](https://nicolasschreuder.github.io/) and [Mohamed Hebiri](https://perso.math.u-pem.fr/hebiri.mohamed/).
 
 My research has focused on the statistical aspects of the sliced Wasserstein distance, particularly estimation and hypothesis testing. More broadly, I am interested in mathematical statistics, optimal transport, and statistical learning theory.
