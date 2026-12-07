@@ -4,57 +4,6 @@ permalink: /
 title: "About me"
 author_profile: true
 ---
-<style>
-  /* Oxford Blue theme */
-  :root {
-    --oxford-blue: #002147;
-    --global-link-color: #254e83;
-    --global-link-color-hover: #002147;
-    --global-link-color-visited: #254e83;
-    --global-masthead-link-color: #002147;
-    --global-masthead-link-color-hover: #254e83;
-    --global-footer-bg-color: #f5f7fa;
-  }
-
-  /* Dark mode compatibility */
-  html[data-theme="dark"] {
-    --oxford-blue: #b4c9e6;
-    --global-link-color: #93b9ec;
-    --global-link-color-hover: #c6dcfa;
-    --global-link-color-visited: #93b9ec;
-    --global-masthead-link-color: #b4c9e6;
-    --global-masthead-link-color-hover: #ffffff;
-    --global-footer-bg-color: #20252d;
-  }
-
-  /* Section headings */
-  .archive h1,
-  .archive h2,
-  .archive h3,
-  .page__title,
-  .author__name {
-    color: var(--oxford-blue);
-  }
-
-  /* Typography */
-  .archive p,
-  .archive li {
-    font-size: 0.95em;
-    line-height: 1.65;
-    text-wrap: pretty;
-  }
-
-  /* Links */
-  .archive a {
-    text-decoration: none;
-    transition: color 0.2s ease;
-  }
-
-  .archive a:hover {
-    text-decoration: underline;
-  }
-</style>
-
 
 I am a third-year PhD student in Applied Mathematics at the [Laboratoire d'Analyse et de Mathématiques Appliquées (LAMA)](https://lama.u-pem.fr/), Université Gustave Eiffel, France, under the supervision of [Nicolas Schreuder](https://nicolasschreuder.github.io/) and [Mohamed Hebiri](https://perso.math.u-pem.fr/hebiri.mohamed/).
 
