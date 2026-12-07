@@ -4,7 +4,6 @@ permalink: /
 title: "About me"
 author_profile: true
 ---
----
 <style>
   .page__content p,
   .page__content li,
