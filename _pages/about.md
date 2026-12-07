@@ -1,3 +1,13 @@
+<style>
+  .page__content p,
+  .page__content li,
+  .archive p,
+  .archive li {
+    font-size: 0.95em;
+    line-height: 1.65;
+    text-wrap: pretty;
+  }
+</style>
 ---
 layout: archive
 permalink: /
