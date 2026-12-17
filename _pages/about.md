@@ -28,7 +28,14 @@ Before pursuing research in applied mathematics, I was trained in mathematics ed
 
 - **Binh Thuan Tran** and K. Nguyen (2026).
   [Sliced Orlicz-Wasserstein](https://drive.google.com/file/d/1-KmuPPWRMfJQmOePG28AIJA8GoPgudla/view?usp=sharing).
-  *Submitted*.
+  <span style="background:#470012;
+             color:white;
+             padding:3px 9px;
+             border-radius:4px;
+             font-size:0.85em;
+             font-weight:600;">
+  ICLR 2027
+</span>
 
 - **Binh Thuan Tran** (2026).
   [Minimax Rates for Estimating Powered Sliced Wasserstein Functionals](https://drive.google.com/file/d/17IDm3kP4H4hwHaDip46tH0enmnAhIF1C/view?usp=sharing).
